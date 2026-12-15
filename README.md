@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Manos 👋
 
-<!--
-**Manostrian/Manostrian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BI Developer at **MDC Stiakakis**, working with Power BI to turn business data into clear and reliable reports: from the data model and DAX measures to the final report design.
 
-Here are some ideas to get you started:
+I'm also interested in data analysis and machine learning with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Power BI · DAX · Power Query · Python · Jupyter
+
+**Featured project**
+- [Power BI Report: Service Company Analytics](https://github.com/Manostrian/powerbi-service-company-report): data model, 189 DAX measures, 10 report pages, drillthrough and a light/dark theme
+
+**Links**
+- LinkedIn: [in/your-profile](https://www.linkedin.com/in/your-profile)
