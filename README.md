@@ -1,13 +1,15 @@
 ### Hi, I'm Manos 👋
 
-I'm a BI Developer at **MDC Stiakakis**, working with Power BI to turn business data into clear and reliable reports: from the data model and DAX measures to the final report design.
+Data Analyst & BI Developer with a growing focus on Machine Learning and AI.
 
-I'm also interested in data analysis and machine learning with Python.
+I build Power BI solutions end to end, from data modelling and DAX to clear, reliable reports that support business decisions. Alongside BI, I work with Python on data analysis, machine learning and AI projects.
 
-**Tools:** Power BI · DAX · Power Query · Python · Jupyter
+🎯 Goal: to grow into a Data Scientist / Machine Learning Engineer role.
 
-**Featured project**
-- [Power BI Report: Service Company Analytics](https://github.com/Manostrian/powerbi-service-company-report): data model, 189 DAX measures, 10 report pages, drillthrough and a light/dark theme
+Tools & Skills
+
+BI & Analytics: Power BI · SQL · DAX · Power Query · Data Modelling · Data Visualization
+Python & ML: Python · Jupyter · pandas · NumPy · scikit-learn · Machine Learning · AI
 
 **Links**
 - LinkedIn: [in/your-profile](https://www.linkedin.com/in/emmanouil-triantafyllakis)
