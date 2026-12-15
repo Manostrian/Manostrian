@@ -9,6 +9,7 @@ I build Power BI solutions end to end, from data modelling and DAX to clear, rel
 Tools & Skills
 
 BI & Analytics: Power BI · SQL · DAX · Power Query · Data Modelling · Data Visualization
+
 Python & ML: Python · Jupyter · pandas · NumPy · scikit-learn · Machine Learning · AI
 
 **Links**
