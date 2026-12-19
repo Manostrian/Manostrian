@@ -1,16 +1,20 @@
 ### Hi, I'm Manos 👋
 
-Data Analyst & BI Developer with a growing focus on Machine Learning and AI.
+Data Analyst & BI Developer with an interest in Machine Learning and Artificial Intelligence.
 
-I build Power BI solutions end to end, from data modelling and DAX to clear, reliable reports that support business decisions. Alongside BI, I work with Python on data analysis, machine learning and AI projects.
+I develop end-to-end Power BI solutions, covering data modelling, SQL, DAX and interactive reporting to transform raw data into meaningful business insights.
 
-🎯 Goal: to grow into a Data Scientist / Machine Learning Engineer role.
+I also use Python for data analysis, statistical modelling and machine learning projects, with a focus on practical applications and data-driven problem solving.
 
-Tools & Skills
+🎯 **Current focus:** Business Intelligence, Applied Machine Learning and Data Science.
 
-BI & Analytics: Power BI · SQL · DAX · Power Query · Data Modelling · Data Visualization
+### Tools & Skills
 
-Python & ML: Python · Jupyter · pandas · NumPy · scikit-learn · Machine Learning · AI
+**BI & Analytics:** Power BI · SQL · DAX · Power Query · Data Modelling · Data Visualization
 
-**Links**
-- LinkedIn: [in/your-profile](https://www.linkedin.com/in/emmanouil-triantafyllakis)
+**Programming & Data Science:** Python · Jupyter · pandas · NumPy · scikit-learn · Machine Learning
+
+**Other Interests:** Artificial Intelligence · Predictive Analytics · Statistical Analysis
+
+### Links
+- LinkedIn: [Emmanouil Triantafyllakis](https://www.linkedin.com/in/emmanouil-triantafyllakis)
